@@ -1,9 +1,9 @@
-import "./Footer.css";
+import "./footer.css";
 
 function Footer() {
   return (
     <footer className="footer">
-      <p>© 2026 All rights reserved.</p>
+      <p>&copy; 2026 All rights reserved.</p>
     </footer>
   );
 }
