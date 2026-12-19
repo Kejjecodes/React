@@ -18,6 +18,7 @@ function App() {
         </div>
         <div>
           <h1>Get started</h1>
+          <button>Hej alla glada</button>
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
