@@ -4,6 +4,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
 import Footer from "./components/footer/footer.jsx";
+import ProductCard from './components/product-card/product-card.jsx'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -31,6 +32,8 @@ function App() {
           Count is {count}
         </button>
       </section>
+
+      <ProductCard />
 
       <div className="ticks"></div>
 
